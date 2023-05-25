@@ -1,7 +1,7 @@
 The solutions are arranged in descending order, the first solution is the simplest and most stable, the others in descending order are less stable and more complex
 
 **Solution 1:** [NopeCHA: CAPTCHA Solver](https://chrome.google.com/webstore/detail/noptcha-recaptcha-hcaptch/dknlfmjaanfblgfdfebhijalfmhmjjjo)\
-Conditions: Only 50 free passes, then paid (the approximate cost is 1 dollar for 1000 solved captchas)   
+Conditions: Only 50 free passes, then paid (at least $5, it is too expensive, it is not recommended to pay)   
 Supports: All popular captchas
 
 **Solution 2:** [Buster: Captcha Solver for Humans](https://github.com/Serega007RU/buster/releases)\
