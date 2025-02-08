@@ -1,10 +1,11 @@
 The solutions are arranged in descending order, the first solution is the simplest and most stable, the others in descending order are less stable and more complex
 
-**Solution 1:** [hektCaptcha](https://chrome.google.com/webstore/detail/hektcaptcha-hcaptcha-solv/bpfdbfnkjelhloljelooneehdalcmljb)\
+**Solution 1:** [miniRPA](https://chromewebstore.google.com/detail/hlifkpholllijblknnmbfagnkjneagid)\
 Conditions: you must enable the Focused Tab option in the extension settings   
 ![image](https://github.com/Serega007RU/Auto-Vote-Rating/assets/64780091/eed60cf8-f7c8-44e8-8902-1b18a97a8b2d)   
 otherwise the extension will not be able to solve the captcha in the background, more details https://github.com/Wikidepia/hektCaptcha-extension/issues/53   
-Supports: Only Google reCAPTCHA and CloudFlare
+Supports: Only Google reCAPTCHA and CloudFlare   
+Alternative: [rektCaptcha](https://chromewebstore.google.com/detail/bbdhfoclddncoaomddgkaaphcnddbpdh)
 
 **Solution 2:** [NopeCHA: CAPTCHA Solver](https://chrome.google.com/webstore/detail/noptcha-recaptcha-hcaptch/dknlfmjaanfblgfdfebhijalfmhmjjjo)\
 Conditions: Only 50 free passes, then paid (at least $5, it is too expensive, it is not recommended to pay)   
