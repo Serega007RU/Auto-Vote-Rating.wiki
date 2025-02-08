@@ -7,7 +7,7 @@ otherwise the extension will not be able to solve the captcha in the background,
 Supports: Only Google reCAPTCHA and CloudFlare   
 Alternative: [rektCaptcha](https://chromewebstore.google.com/detail/bbdhfoclddncoaomddgkaaphcnddbpdh)
 
-**Solution 2:** [NopeCHA: CAPTCHA Solver](https://chrome.google.com/webstore/detail/noptcha-recaptcha-hcaptch/dknlfmjaanfblgfdfebhijalfmhmjjjo)\
+**Solution 2:** [NopeCHA: CAPTCHA Solver](https://chromewebstore.google.com/detail/dknlfmjaanfblgfdfebhijalfmhmjjjo)\
 Conditions: Only 50 free passes, then paid (at least $5, it is too expensive, it is not recommended to pay)   
 Supports: All popular captchas
 
@@ -17,11 +17,11 @@ Supports: Only Google reCAPTCHA
 
 **Solution 4:** Recaptcha gives free captcha passes based on your score. Score is evaluated from various factors, but it is mainly aimed at evaluating whether you are a robot or not. Let's say if you pass a recaptcha too often a day, you will be considered a robot and score will fall and will not allow you to pass a captcha for free. Go through as few captchas as possible per day (5-10 times). Also log in to your Google account (preferably to the account where you really do something, watch YouTube, watch gmail, etc.), this will increase your score.
 
-**Solution 5:** [2Captcha Solver](https://chrome.google.com/webstore/detail/2captcha-solver-auto-reco/ifibfemgeogfhoebkmokieepdoobkbpo)\
+**Solution 5:** [2Captcha Solver](https://chromewebstore.google.com/detail/ifibfemgeogfhoebkmokieepdoobkbpo)\
 Conditions: Paid (the approximate cost is 1 dollar for 1000 solved captchas)   
 Supports: All popular captchas
 
-**Solution 6:** [CapMonster Cloud](https://chrome.google.com/webstore/detail/capmonster-cloud-%E2%80%94-automa/pabjfbciaedomjjfelfafejkppknjleh)\
+**Solution 6:** [CapMonster Cloud](https://chromewebstore.google.com/detail/pabjfbciaedomjjfelfafejkppknjleh)\
 Conditions: Paid (the approximate cost is 1 dollar for 1000 solved captchas)   
 Supports: All popular captchas
 
